@@ -1,0 +1,29 @@
+# Canonical names per entity, in every writing system the entity actually uses.
+#
+# These are not translations. They are the strings the entity publishes about
+# itself in each market. A transliteration that nobody uses is noise: it widens
+# the match without adding evidence, and it is how a reviewer ends up accepting
+# a local company whose romanised name happens to collide.
+#
+# Added when a review was wrong because a name was missing. The incident is in
+# the comment, so nobody removes the line to "tidy up" later.
+
+north_coast_coffee:
+  latin: ["North Coast Coffee", "North Coast Coffee Co", "NCC"]
+  # 2026-03-11: a reviewer rejected 140 valid records in Japan because the
+  # katakana form was absent and the Latin form appears nowhere on the shopfront.
+  japanese: ["ノースコーストコーヒー"]
+  korean: ["노스코스트커피"]
+  cyrillic: ["Норт Кост Кофе"]
+
+harbour_bakehouse:
+  latin: ["Harbour Bakehouse", "Harbor Bakehouse"]
+  # 2026-04-02: the US spelling is a different legal entity in one market but the
+  # same client-facing chain. Both forms stay; the domain decides which record wins.
+  greek: ["Χάρμπορ Μπέικχαουζ"]
+
+verde_mercado:
+  latin: ["Verde Mercado", "Mercado Verde"]
+  # 2026-05-19: word order is reversed in two markets. Treating them as separate
+  # entities split one chain's coverage across two rows for a month.
+  portuguese: ["Mercado Verde"]

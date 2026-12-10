@@ -1,0 +1,30 @@
+# Per-market rules. The same evidence means different things in different places.
+#
+# Without this file the reviewer applies one global standard and is wrong in a
+# predictable direction per market: too strict where addresses are informal, too
+# loose where a shared building hosts dozens of unrelated businesses.
+
+JP:
+  address_precision: building_level
+  # Many addresses resolve to a building, not a unit. Requiring a unit number
+  # rejects valid records.
+  unit_number_required: false
+  name_language_expected: ["japanese", "latin"]
+  notes: "2026-03-11: strict unit matching rejected 1,200 valid stores."
+
+GR:
+  address_precision: street_level
+  unit_number_required: false
+  name_language_expected: ["greek", "latin"]
+  notes: "Transliteration is inconsistent across sources; the Greek form is authoritative."
+
+BR:
+  address_precision: street_level
+  unit_number_required: true
+  name_language_expected: ["portuguese", "latin"]
+  notes: "2026-05-19: shopping-centre units share a street address; the unit is what separates them."
+
+US:
+  address_precision: street_level
+  unit_number_required: true
+  name_language_expected: ["latin"]

@@ -1,0 +1,39 @@
+# Verified domains, and the rule for what counts as a match.
+#
+# The rule matters as much as the domain. "Contains the brand's domain" is not a
+# rule: a review aggregator that embeds the official URL in a query string would
+# pass it. Each entry names the comparison to perform.
+#
+# This file is the top of the evidence hierarchy. A record whose website matches
+# here is accepted even when its name looks wrong, and that ordering is stated in
+# the compiled brief rather than left to the reviewer to infer.
+
+north_coast_coffee:
+  domains:
+    - value: northcoastcoffee.example
+      match: registrable_domain   # host must equal this, subdomains allowed
+    - value: ncc-japan.example
+      match: registrable_domain
+  # 2026-03-11: franchise sites sit on a per-store subdomain. Exact-host matching
+  # rejected 1,200 valid stores before this was relaxed to the registrable domain.
+
+harbour_bakehouse:
+  domains:
+    - value: harbourbakehouse.example
+      match: registrable_domain
+    - value: order.harbourbakehouse.example
+      match: exact_host
+  # 2026-04-02: the ordering host is operated by a third party and carries records
+  # for several unrelated chains, so it only counts as evidence on an exact match.
+
+verde_mercado:
+  domains:
+    - value: verdemercado.example
+      match: registrable_domain
+
+# Hosts that are never evidence, whoever they appear for.
+never_evidence:
+  - value: maps-aggregator.example
+    reason: "2026-02-07: aggregator echoes the official URL inside a query string."
+  - value: linktree-style.example
+    reason: "2026-06-21: link-in-bio host, any entity can publish any link there."
