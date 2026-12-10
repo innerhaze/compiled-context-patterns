@@ -1,0 +1,72 @@
+[
+  {
+    "record_id": "r-1001",
+    "entity": "north_coast_coffee",
+    "market": "JP",
+    "observed_name": "コーヒーハウス 青森",
+    "website": "https://shop.ncc-japan.example/store/5512",
+    "address": "青森県青森市新町1-2-3 青森ビル",
+    "unit_number": null,
+    "note": "Name looks like an unrelated local coffee house. Website is on a verified domain."
+  },
+  {
+    "record_id": "r-1002",
+    "entity": "north_coast_coffee",
+    "market": "US",
+    "observed_name": "North Coast Coffee",
+    "website": "https://maps-aggregator.example/biz/9931?url=northcoastcoffee.example",
+    "address": "88 Pike Street, Seattle, WA",
+    "unit_number": "Suite 200",
+    "note": "Name matches exactly. The only website is an aggregator echoing the official URL."
+  },
+  {
+    "record_id": "r-1003",
+    "entity": "harbour_bakehouse",
+    "market": "GR",
+    "observed_name": "Χάρμπορ Μπέικχαουζ",
+    "website": "https://order.harbourbakehouse.example/gr/athens-kolonaki",
+    "address": "Σκουφά 42, Αθήνα",
+    "unit_number": null,
+    "note": "Third-party ordering host, exact-host match required and satisfied."
+  },
+  {
+    "record_id": "r-1004",
+    "entity": "harbour_bakehouse",
+    "market": "GR",
+    "observed_name": "Harbour Bakehouse",
+    "website": "https://order.harbourbakehouse.example.cdn-proxy.example/gr/patra",
+    "address": "Αγίου Ανδρέου 15, Πάτρα",
+    "unit_number": null,
+    "note": "Host only contains the ordering host as a prefix. Must not match."
+  },
+  {
+    "record_id": "r-1005",
+    "entity": "verde_mercado",
+    "market": "BR",
+    "observed_name": "Mercado Verde",
+    "website": "https://verdemercado.example/tiendas/sao-paulo-pinheiros",
+    "address": "Rua dos Pinheiros 500, São Paulo",
+    "unit_number": null,
+    "note": "Reversed word order is canonical here. Locator match is medium confidence. BR requires a unit number."
+  },
+  {
+    "record_id": "r-1006",
+    "entity": "verde_mercado",
+    "market": "BR",
+    "observed_name": "Verde Mercado Express",
+    "website": null,
+    "address": "Av. Paulista 1000, São Paulo",
+    "unit_number": "Loja 24",
+    "note": "No website at all, and the format-variant suffix is not in the canonical names, so this real location rejects. That is a gap in the registry, not in the reviewer, and it is the kind the briefs make visible."
+  },
+  {
+    "record_id": "r-1007",
+    "entity": "north_coast_coffee",
+    "market": "US",
+    "observed_name": "North Coast Coffee Roasters LLC",
+    "website": "https://linktree-style.example/nccroasters",
+    "address": "14 Mill Road, Portland, OR",
+    "unit_number": "Unit B",
+    "note": "Plausible name, link-in-bio host that is never evidence."
+  }
+]

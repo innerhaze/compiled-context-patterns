@@ -1,0 +1,38 @@
+{
+  "north_coast_coffee": {
+    "display_name": "North Coast Coffee",
+    "primary_category": "coffee_shop",
+    "home_market": "US",
+    "markets": ["US", "JP"],
+    "record_counts": {"US": 1840, "JP": 1203},
+    "corporate": {
+      "parent": null,
+      "sibling_banners": [],
+      "format_variants": ["kiosk", "full_store"]
+    }
+  },
+  "harbour_bakehouse": {
+    "display_name": "Harbour Bakehouse",
+    "primary_category": "bakery",
+    "home_market": "US",
+    "markets": ["US", "GR"],
+    "record_counts": {"US": 412, "GR": 77},
+    "corporate": {
+      "parent": null,
+      "sibling_banners": ["harbor_bakehouse_llc"],
+      "format_variants": ["full_store"]
+    }
+  },
+  "verde_mercado": {
+    "display_name": "Verde Mercado",
+    "primary_category": "grocery",
+    "home_market": "BR",
+    "markets": ["BR"],
+    "record_counts": {"BR": 655},
+    "corporate": {
+      "parent": null,
+      "sibling_banners": [],
+      "format_variants": ["full_store", "express"]
+    }
+  }
+}
