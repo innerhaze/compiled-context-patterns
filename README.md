@@ -32,7 +32,7 @@ Nobody types these. Change a registry line and every brief that depends on it ch
 
 Three properties follow from treating the brief as a build artifact rather than a string:
 
-**It is versionable.** The brief from last week diffs against this week's, so a change in behaviour has a visible cause.
+**It is versionable.** The brief from last week diffs against this week's, so a change in behavior has a visible cause.
 
 **It is inspectable after the fact.** When a verdict is questioned months later, you open the exact brief it came from instead of reconstructing what the prompt probably said.
 
@@ -143,8 +143,8 @@ The synthetic data is small on purpose. The complexity worth showing here is not
 
 ## Related
 
-- [`llm-verification-patterns`](https://github.com/innerhaze/llm-verification-patterns) — the three-layer contract that runs after the verdict
-- [`domain-rules-as-config`](https://github.com/innerhaze/domain-rules-as-config) — the registries, and rules that carry their originating incident
-- [`safe-mutation-patterns`](https://github.com/innerhaze/safe-mutation-patterns) — what the approved write is allowed to touch
-- [`data-validation-architecture`](https://github.com/innerhaze/data-validation-architecture) — the validation stack in front of a client delivery
-- [`operator-driven-pipelines`](https://github.com/innerhaze/operator-driven-pipelines) — two stages, no mid-run questions, a punch list at the end
+- [`llm-verification-patterns`](https://github.com/innerhaze/llm-verification-patterns): the three-layer contract that runs after the verdict
+- [`domain-rules-as-config`](https://github.com/innerhaze/domain-rules-as-config): the registries, and rules that carry their originating incident
+- [`safe-mutation-patterns`](https://github.com/innerhaze/safe-mutation-patterns), what the approved write is allowed to touch
+- [`data-validation-architecture`](https://github.com/innerhaze/data-validation-architecture): the validation stack in front of a client delivery
+- [`operator-driven-pipelines`](https://github.com/innerhaze/operator-driven-pipelines): two stages, no mid-run questions, a punch list at the end
